@@ -13,3 +13,9 @@ HandyShop is a platform to buy market products in an easy way. The objective to 
 | Yuri Matheus Dias Pereira | [yuri-m-dias](https://github.com/yuri-m-dias) |
 The amount of worked hours won't be discriminated  due to the nature of this project (self-paced and for learning purposes), but we have sort of 15,75 hours/person per week to work on it.
 
+#Schedule
+* Iteration 1: 06/03/2017 - 19/03/2017
+ * Module: Inventory Control - Requirements, Design, API construction and Tests
+* Iteration 2: 20/03/2017 - 10/04/2017
+ * React Training
+ * Module: Inventory Control - Storyboard, Client construction

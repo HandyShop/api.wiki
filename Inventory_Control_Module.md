@@ -77,6 +77,14 @@ TODO: filtering and sorting
             }
         ]
 
+### Create a new product [PUT]
+
+Creates a new product following the product specification, already linked to this
+market.
+<!-- Should return the create product, or at least it's id. Reference? -->
+
++ Response 200 (application/json)
+
 ## Product detail [/markets/{market_id}/products/{product_id}]
 
 References one product from a market.
